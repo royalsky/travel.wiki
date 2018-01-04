@@ -17,11 +17,11 @@
 ![Du Lịch Mỹ](http://vietmytravel.com/wp-content/uploads/2017/11/du-lich-my.jpg)
 ![Đi Mỹ Không Suy Nghĩ](http://vietmytravel.com/wp-content/uploads/2017/11/du-lich-chau-my.jpg)
 <br><b>Du Lịch Việt Mỹ </b>đã và đang không ngừng phát triển bền vững từ năm 2008 đến nay, <b>Vietmytravel</b> nằm trong top các công ty du lịch hàng đầu Việt Nam. Mà lĩnh vực then chốt là chuyên tổ chức tour du lịch Nước Ngoài (Du Lịch Mỹ, Úc, Châu Á, Châu Âu), Du Lịch trong Nước(nội địa) và dịch vụ Visa (với tỉ lệ đậu Visa lên đến 99%) với chất lượng dịch vụ cũng như uy tín và độ chuyên nghiệp hàng đầu ở Việt Nam.
-” Đi Mỹ Không Suy Nghĩ ” với Vietmytravel. Là một công ty chuyên tổ chức Tour du lịch Mỹ,Canada,Úc và các nước phát triển trên thế giới.Tỉ lệ đậu Visa Việt Mỹ lên đến 99% trong những năm qua.Quý khách sẽ không cần lo lắng về các dịch vụ cũng như Visa nữa.Liên Hệ <b>0964 51 51 51</b> để được tư vấn và hổ trợ Làm Visa Mỹ.
+<b>” Đi Mỹ Không Suy Nghĩ ”</b> với <b>Vietmytravel</b>. Là một công ty chuyên tổ chức Tour du lịch Mỹ,Canada,Úc và các nước phát triển trên thế giới.Tỉ lệ đậu Visa Việt Mỹ lên đến 99% trong những năm qua.Quý khách sẽ không cần lo lắng về các dịch vụ cũng như Visa nữa.Liên Hệ <b>0964 51 51 51</b> để được tư vấn và hổ trợ Làm <b>Visa Mỹ</b>.
 <br>![Làm Visa Mỹ](http://vietmytravel.com/wp-content/uploads/2017/10/thu-tuc.jpg)
-<br>Bên cạnh đó Du Lịch Việt Mỹ cũng có cung cấp dịch vụ visa, Vé máy bay trong và ngoài nước, cho thuê xe du lịch, nhà hàng, khách sạn, nhưng hoạt động chính của công ty là thiết kế và thực hiện Tour một cách chuyên nghiệp với các Tour tham quan, nghỉ dưỡng kết hợp với thăm thân nhân trong và ngoài nước.Mục tiêu phát triển của <b>Công Ty Du Lịch Việt Mỹ</b> là phát triển kinh doanh trực tuyến về các lĩnh vực nhà hàng, khách sạn, vé máy bay… và khai thác các Tour độc lạ như Anh, Âu, Úc, Mỹ, Nhật Bản, Hàn Quốc, Dubai, Myanmar…
-————————————————————————————————————————————————————————————–
-<b>Quý khách cần tư vấn về các Tour trong và ngoài nước vui lòng liên hệ với  Vietmytravel theo thông tin  bên dưới:
+<br>Bên cạnh đó <b>Công Ty Du Lịch Việt Mỹ</b> cũng có cung cấp dịch vụ visa, Vé máy bay trong và ngoài nước, cho thuê xe du lịch, nhà hàng, khách sạn, nhưng hoạt động chính của công ty là thiết kế và thực hiện Tour một cách chuyên nghiệp với các Tour tham quan, nghỉ dưỡng kết hợp với thăm thân nhân trong và ngoài nước.Mục tiêu phát triển của <b>Công Ty Du Lịch Việt Mỹ</b> là phát triển kinh doanh trực tuyến về các lĩnh vực nhà hàng, khách sạn, vé máy bay… và khai thác các Tour độc lạ như Anh, Âu, Úc, Mỹ, Nhật Bản, Hàn Quốc, Dubai, Myanmar…
+<br>——————————————————————————————————————————
+<br><b>Quý khách cần tư vấn về các Tour trong và ngoài nước vui lòng liên hệ với  Vietmytravel theo thông tin  bên dưới:
 <br>Trụ sở chính : VietMyBuilding 85/31 Nguyễn Thế Truyện-P.Tân Sơn Nhì-Q .Tân Phú-TP.HCM
 <br>Điện thoại: (02)873.087.087 – 0964 51 51 51
 <br>Email: info@vietmytravel.com
